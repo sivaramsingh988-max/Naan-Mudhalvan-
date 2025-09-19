@@ -1,0 +1,2 @@
+# Naan-Mudhalvan-
+The Buzzer Project using Arduino is a simple alarm system that produces sound alerts when certain conditions are met. A buzzer is connected to the Arduino board, which controls it through digital signals. When the Arduino sends a HIGH signal, the buzzer turns ON and produces sound; when a LOW signal is given, the buzzer turns OFF.  
